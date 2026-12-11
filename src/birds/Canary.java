@@ -3,12 +3,12 @@ package birds;
 public class Canary extends Bird {
 	private double size;
 	
-	Canary(char sex, int age, double size){
-		super(sex, age);
+	Canary(char sex, int age, double size,PersonalData names){
+		super(sex, age,names);
 		this.size = size;
 	}
-	Canary(char sex, int age){
-		super(sex, age);
+	Canary(char sex, int age,PersonalData names){
+		super(sex, age, names);
 		
 	}
 	void height() {
@@ -22,4 +22,5 @@ public class Canary extends Bird {
 	public void setSize(double size) {
 		this.size = size;
 	}
+	
 }

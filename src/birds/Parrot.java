@@ -4,13 +4,13 @@ public class Parrot extends Bird {
 	private char region;
 	 private String color;
 	
-	public Parrot(char sex, int age,char region,String color){
-		super(sex, age);
+	public Parrot(char sex, int age,char region,String color,PersonalData names){
+		super(sex, age,names);
 		this.region = region;
 		this.color =color;
 		
 	}
-	void whereAreYouFrom() {
+	public void whereAreYouFrom() {
 		if(region == 'N')
 			System.out.println("North");
 		if(region == 'E')
@@ -22,5 +22,8 @@ public class Parrot extends Bird {
 	}
 	public void setRegion(char region) {
 		this.region = region;
+	}
+	public void sing() {
+		System.out.println("My name is "+names.getBirdName()+", Tweet-tweet pretty parrot");
 	}
 }
